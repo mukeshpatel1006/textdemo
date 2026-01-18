@@ -1,0 +1,7 @@
+streamlit
+deep-translator
+langdetect
+PyMuPDF
+pytesseract
+Pillow
+python-docx
